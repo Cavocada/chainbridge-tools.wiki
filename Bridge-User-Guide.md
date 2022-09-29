@@ -1,4 +1,3 @@
-# Rialto-Bridge
 Rialto is a bidirectional bridge that connects Findora to other EVM-compatible blockchains. 
 
 Supported paths & asset types: 
@@ -6,11 +5,11 @@ Supported paths & asset types:
 - Ethereum <> Findora (Mainnet, ERC-20 standard)
 - Polygon <> Findora (Testnet, ERC-20 standard, ERC-721 standard)
 
-This guide will walk you through how to configure the bridge to move assets from Binance Smart Chain (BSC) to Findora while using your Metamask Wallet.
+This guide will walk you through how to configure the bridge (using Binance Smart Chain as an example) to move assets from Binance Smart Chain (BSC) to Findora while using your Metamask Wallet.
 Below are the key steps to move assets over from a source network (such as BSC) to a destination network (such as Findora).
 
 # How to use Rialto bridge
-## 1. Go the the Rialto bridge website:
+## 1. Go the Rialto bridge website:
 https://www.rialtobridge.io/
 ## 2. Connect Metamask to Findora:
 Goto Metamask’s “Add Network” screen and configure Metamask to connect with Findora using the settings below:
@@ -22,7 +21,7 @@ Goto Metamask’s “Add Network” screen and configure Metamask to connect wit
 ## 3. Fund your wallet with source chain's coins for gas fee.
 Taking the BSC chain as example, the Rialto bridge transactions whose assets originate from BSC chain must pay BNB gas fees on the BSC side of the bridge. Thus, you must first buy or transfer BNB tokens into your BSC Mainnet Metamask wallet. If you don’t have BNB tokens, you can buy them from an exchange like Binance.com or any other exchanges.
 ## 4. Transfer Tokens Across Bridge
-Taking the BSC chain as example, the following steps instruct a basic flow of the bridge transaction:
+Taking the BSC chain as an example, the following steps instruct a basic flow of the bridge transaction:
 - Goto [rialtobridge.io](https://rialtobridge.io/) and connect your BSC Metamask wallet.
 - Next set the “Source Network” to BSC.
 - Enter the token type and token amount you wish to send from BSC to Findora.
