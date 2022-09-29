@@ -48,8 +48,6 @@ To view the completed bridge transaction log, goto evm.findorascan.io. Enter you
 <img alt="image" src="https://user-images.githubusercontent.com/6455523/193141331-c44fe6c8-6ea1-468d-8d45-fb0478c1ac96.png">
 </div>
 
-#
-
 
 
 
