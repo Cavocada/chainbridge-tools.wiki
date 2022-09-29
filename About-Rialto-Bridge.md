@@ -1,3 +1,6 @@
+$5m Rialto Bridge Reimbursement Program (starting 9a PT on 3/22/22) To celebrate the launch, Findora Foundation will be allocating part of its $5m bridge reimbursement budget to reimburse users for any fees incurred when moving assets into the Findora ecosystem via Rialto.
+
+
 ## Overview
 
 Rialto Bridge is a modular multi-directional blockchain bridge to allow data and value transfer between a number of blockchains. This should enable users to specify a destination blockchain from their source chain and send data to that blockchain for consumption on the destination chain.
