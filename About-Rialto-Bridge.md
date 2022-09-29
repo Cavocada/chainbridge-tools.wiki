@@ -47,5 +47,3 @@ At a high level, Rialto’s architecture involves a source chain, a destination 
 ## Audit Report 
 [Chainbridge Audit Report](https://consensys.net/diligence/audits/private/adash47d-chainbridge/)
 
-
-
