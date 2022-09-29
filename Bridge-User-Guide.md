@@ -1,5 +1,6 @@
 # Rialto-Bridge
-Rialto bridge based on ChainSafe.
+Rialto is a bidirectional bridge that connects Findora to other EVM-compatible blockchains. This guide will walk you through how to configure the bridge to move assets from Binance Smart Chain (BSC) to Findora while using your Metamask Wallet.
+Below are the key steps to move assets over from a source network (such as BSC) to a destination network (such as Findora).
 
 # How to use Rialto bridge
 ## 1. Go the the Rialto bridge website:
