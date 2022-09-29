@@ -1,5 +1,6 @@
 # Rialto-Bridge
 Rialto is a bidirectional bridge that connects Findora to other EVM-compatible blockchains. 
+
 Supported paths & asset types: 
 - Binance Smart Chain <> Findora (Mainnet, ERC-20 standard)
 - Ethereum <> Findora (Mainnet, ERC-20 standard)
