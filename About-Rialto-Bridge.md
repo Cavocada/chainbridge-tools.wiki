@@ -1,4 +1,4 @@
-$5m Rialto Bridge Reimbursement Program (starting 9a PT on 3/22/22) To celebrate the launch, Findora Foundation will be allocating part of its $5m bridge reimbursement budget to reimburse users for any fees incurred when moving assets into the Findora ecosystem via Rialto.
+$5m Rialto Bridge Reimbursement Program (starting 9a PT on 3/22/22) To celebrate the launch, Findora Foundation will be allocating part of its $5m bridge reimbursement budget to reimburse users for any fees incurred when moving assets into the Findora ecosystem via Rialto. (see [Discord announcement](https://discord.com/channels/789009413976883220/1022841707374583869/1022841707374583869) for more details)
 
 
 ## Overview
