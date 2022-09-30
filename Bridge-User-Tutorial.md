@@ -9,16 +9,16 @@ This guide will walk you through how to configure the bridge (using Binance Smar
 Below are the key steps to move assets over from a source network (such as BSC) to a destination network (such as Findora).
 
 # How to use Rialto bridge
-## 1. Go the Rialto bridge website:
+## 1. Go the Rialto bridge website
 https://www.rialtobridge.io/
-## 2. Connect Metamask to Findora:
+## 2. Connect Metamask to Findora
 Goto Metamask’s “Add Network” screen and configure Metamask to connect with Findora using the settings below:
 - Network Name: Findora
 - RPC URL: https://rpc-mainnet.findora.org
 - Chain ID: 2152
 - Currency Symbol: FRA
 - Block Explorer: https://evm.findorascan.io
-## 3. Fund your wallet with source chain's coins for gas fee.
+## 3. Fund your wallet with source chain's coins for gas fee
 Taking the BSC chain as example, the Rialto bridge transactions whose assets originate from BSC chain must pay BNB gas fees on the BSC side of the bridge. Thus, you must first buy or transfer BNB tokens into your BSC Mainnet Metamask wallet. If you don’t have BNB tokens, you can buy them from an exchange like Binance.com or any other exchanges.
 ## 4. Transfer Tokens Across Bridge
 Taking the BSC chain as an example, the following steps instruct a basic flow of the bridge transaction:
