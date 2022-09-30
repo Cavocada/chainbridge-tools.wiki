@@ -5,7 +5,7 @@ Supported paths & asset types:
 - Ethereum <> Findora (Mainnet, ERC-20 standard)
 - Polygon <> Findora (Testnet, ERC-20 standard, ERC-721 standard)
 
-A few content pieces to help you understand how Rialto Bridge works: 
+A few content pieces to help you better understand how Rialto Bridge works under the hood: 
 - [Intro to Rialto Bridge](https://medium.com/findorafoundation/building-bridges-introducing-rialto-e564c6b19d6e)
 - [Rialto Bridge Workshop](https://medium.com/findorafoundation/findora-rialto-bridge-workshop-recap-the-interoperability-scalability-privacy-story-f3c71312064c)
 - [Bridge Architecture Deepdive](https://medium.com/findorafoundation/rialto-bridge-architecture-deep-dive-55887eaa9bb9)
