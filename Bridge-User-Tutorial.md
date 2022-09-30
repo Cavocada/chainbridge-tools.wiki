@@ -5,6 +5,12 @@ Supported paths & asset types:
 - Ethereum <> Findora (Mainnet, ERC-20 standard)
 - Polygon <> Findora (Testnet, ERC-20 standard, ERC-721 standard)
 
+A few content pieces to help you understand how Rialto Bridge works: 
+- [Intro to Rialto Bridge](https://medium.com/findorafoundation/building-bridges-introducing-rialto-e564c6b19d6e)
+- [Rialto Bridge Workshop](https://medium.com/findorafoundation/findora-rialto-bridge-workshop-recap-the-interoperability-scalability-privacy-story-f3c71312064c)
+- [Bridge Architecture Deepdive](https://medium.com/findorafoundation/rialto-bridge-architecture-deep-dive-55887eaa9bb9)
+- [Bridge Tutorial](https://medium.com/findorafoundation/9-findora-academy-how-to-use-rialto-bridge-a-mini-tutorial-e8b5ee5b0fa2).
+
 This guide will walk you through how to configure the bridge (using Binance Smart Chain as an example) to move assets from Binance Smart Chain (BSC) to Findora while using your Metamask Wallet.
 Below are the key steps to move assets over from a source network (such as BSC) to a destination network (such as Findora).
 
