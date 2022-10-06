@@ -1,3 +1,10 @@
+ck [Discord announcement](https://discord.com/channels/789009413976883220/1022841707374583869/1022841707374583869) for more details)
+
+
+## Overview
+
+Rialto Bridg
+
 ###Overview
 
 Rialto is a bridge application that provides connectivity between two EVM-compatible chains. It achieves this by providing event relaying across chains.
