@@ -1,4 +1,5 @@
 ###Overview
+
 Rialto is a bridge application that provides connectivity between two EVM-compatible chains. It achieves this by providing event relaying across chains.
 
 ##How a bridge functions
