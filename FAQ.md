@@ -1,9 +1,9 @@
 <details>
 <summary>1. Are there any fees for using the Rialto Bridge?</summary>
 <p>
-The fees you pay when using the Riatlo Bridge consisted of 2 parts: 
-txn fee is to reimburse the relayers for paying the transaction fee, i.e. contract calls.
-bridge fee, bridge fee is charged by the bridge manager
+The fees you pay when using the Rialto Bridge consisted of 2 parts: 
+1. txn fee is to reimburse the relayers for paying the transaction fee, i.e. contract calls.
+2. bridge fee, bridge fee is charged by the bridge manager
 <img width="544" alt="image" src="https://user-images.githubusercontent.com/74566315/194412269-d25be577-9130-48b4-b37d-f559cfc75afe.png">
 
 </p>
