@@ -1,10 +1,11 @@
 <details>
 <summary>1. Are there any fees for using the Rialto Bridge?</summary>
 <p>
-Rialto Bridge Fee consisted of 2 parts: the first part is to reimburse the relayers for paying the transaction fee on Findora (and Rialto waives this fee right now); the second part is to reimburse the transaction fee, i.e. contract call to Rialto bridge on foreign chains like Ethereum, (and users pay for this fee).
+The fees you pay when using the Riatlo Bridge consisted of 2 parts: 
+txn fee is to reimburse the relayers for paying the transaction fee, i.e. contract calls.
+bridge fee, bridge fee is charged by the bridge manager
+<img width="544" alt="image" src="https://user-images.githubusercontent.com/74566315/194412269-d25be577-9130-48b4-b37d-f559cfc75afe.png">
 
-For a BSC->Findora transfer, the cost is 330 FRA tokens (~.01 USD);
-For an Ethereum->Findora transfer, the cost is 2000 FRA tokens (~around $6.5 USD). There is a gas fee reimbursement program for all new users who use the bridge to migrate their assets to the Findora ecosystem.
 </p>
 </details>
 
