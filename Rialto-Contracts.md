@@ -8,7 +8,7 @@
 | Handler       | Findora           | 0xfe81c6920A326dfE6FeF96b98BBd03e60522422B | Rialto-BSC  |
 | Bridge        | BSC               | 0x9E9215117A5750c4Ed192FFC9e1B381Ed443DDEC | Rialto-BSC  |
 | Handler       | BSC               | 0xa706A663d924aA42E3F13e4516dC54621AE75af6 | Rialto-BSC  |
-| Bridge        | Ethreum           | 0xed2E911296c27D08a94339977c9485C5B01bfe22 | Rialto-Ethereum|
+| Bridge        | Ethereum           | 0xed2E911296c27D08a94339977c9485C5B01bfe22 | Rialto-Ethereum|
 | Bridge        | Findora          | 0xa253D642aCAEb9dB8ccD4e2705ef2fCd93649F59 | Rialto-Ethereum|
 
 ### Rialto bridge contracts for Anvil Testnet
